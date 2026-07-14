@@ -1,0 +1,11 @@
+rut;nombre;telefono;correo;calle;numero;comuna;region;cargo;sueldo;aniosExperiencia
+18765432-1;Rodrigo Munoz;987654321;rodrigo@gmail.com;Pasaje Lago Azul;450;Puerto Varas;Los Lagos;Guia Turistico;750000;5
+16234567-8;Paula Soto;976543210;paula@outlook.com;Calle Los Arrayanes;125;Puerto Varas;Los Lagos;Operadora Turistica;820000;7
+20345678-9;Diego Perez;965432109;diego@gmail.com;Camino Los Ulmos;310;Llanquihue;Los Lagos;Proveedor de Transporte;900000;4
+17456789-2;Carolina Diaz;954321098;carolina@outlook.com;Pasaje Mirador del Lago;85;Frutillar;Los Lagos;Guia Gastronomica;780000;6
+19567890-3;Matias Silva;943210987;matias@gmail.com;Calle Bosque Sur;620;Puerto Montt;Los Lagos;Operador Local;850000;3
+18111222-4;Camila Rojas;932145678;camila@gmail.com;Calle Volcan Osorno;210;Puerto Varas;Los Lagos;Guia Turistico;760000;4
+17123456-5;Felipe Aguilar;921234567;felipe@outlook.com;Pasaje Las Rosas;55;Llanquihue;Los Lagos;Operadora Turistica;800000;5
+20123456-6;Andrea Morales;912345678;andrea@gmail.com;Camino Ensenada;700;Puerto Varas;Los Lagos;Guia Turistico;780000;6
+19111222-7;Sebastian Vera;934567890;sebastian@gmail.com;Avenida Alemania;145;Frutillar;Los Lagos;Operador Local;790000;4
+21123456-8;Valentina Torres;945678901;valentina@outlook.com;Calle Las Lumas;380;Puerto Montt;Los Lagos;Operador Local;840000;2
